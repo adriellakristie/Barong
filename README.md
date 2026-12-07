@@ -1,4 +1,4 @@
-# Final Project
+# Barong
 
 Meet Wayan
 a Barong by Adriella Kristie
